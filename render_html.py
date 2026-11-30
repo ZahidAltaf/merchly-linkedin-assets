@@ -109,6 +109,8 @@ h1.md{{font-size:64px}}
 .card{{background:{t['card']};border:1px solid {t['line']};border-radius:28px;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 24px 60px -30px rgba(20,17,43,.35)}}
 .foot{{height:118px;border-top:1px solid {t['line']};display:flex;align-items:center;justify-content:space-between;font-size:21px;color:{t['sub']};position:relative;z-index:2}}
 .foot b{{color:{t['ink']};font-weight:700}}
+.foot>span:last-child{{white-space:nowrap;margin-left:24px}}
+.foot>span:first-child{{min-width:0}}
 .dot{{display:inline-block;width:12px;height:12px;border-radius:50%;background:#FACC15;margin-right:12px;vertical-align:middle}}
 .ico{{display:flex;align-items:center;justify-content:center;border-radius:18px;flex:none}}
 """
